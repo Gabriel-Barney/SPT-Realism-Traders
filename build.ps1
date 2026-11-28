@@ -1,13 +1,13 @@
 param(
-    [string]$SptRuntimePath = 'F:\SPT-4.1.6-Mod-Dev - Copy\SPT_Runtime',
-    [string]$DotnetPath = '',
+    # SPT 4.1.6 SPT_Runtime directory; defaults to the SPT_RUNTIME_PATH environment variable.
+    [string]$SptRuntimePath = $env:SPT_RUNTIME_PATH,
+    # dotnet executable; defaults to SPT_DOTNET_PATH, then dotnet on PATH.
+    [string]$DotnetPath = $env:SPT_DOTNET_PATH,
     [switch]$SkipTests
 )
 $ErrorActionPreference = 'Stop'
-if (!$DotnetPath) {
-    $bundled = Join-Path $PSScriptRoot '..\SPT Realism\realism-server-port\.dotnet\dotnet.exe'
-    $DotnetPath = if (Test-Path -LiteralPath $bundled) { $bundled } else { (Get-Command dotnet -ErrorAction Stop).Source }
-}
+if (!$SptRuntimePath) { throw 'Pass -SptRuntimePath or set SPT_RUNTIME_PATH to an SPT 4.1.6 SPT_Runtime directory.' }
+if (!$DotnetPath) { $DotnetPath = (Get-Command dotnet -ErrorAction Stop).Source }
 $env:DOTNET_CLI_HOME = Join-Path $PSScriptRoot '.build-home'
 $env:DOTNET_CLI_TELEMETRY_OPTOUT = '1'
 $env:DOTNET_ADD_GLOBAL_TOOLS_TO_PATH = 'false'

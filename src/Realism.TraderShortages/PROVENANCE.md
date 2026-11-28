@@ -2,7 +2,7 @@
 
 Original scarcity behavior: Fontaine's SPT Realism release supplied as
 `Realism-Mod-1.6.4-SPT-3.11.0/user/mods/SPT-Realism` (its package metadata says 1.6.3).
-The original license is preserved in LICENSE.upstream.txt. This is an unofficial local derivative.
+The original license is preserved in LICENSE.upstream.txt. This is an unofficial derivative.
 
 StockRoller adapts the C# TraderStock.cs implementation in the supplied realism-server-port
 and upstream `src/traders/traders.ts` (RandomizeTraderAssort). Category and caliber data are

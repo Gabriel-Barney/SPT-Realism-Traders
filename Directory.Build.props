@@ -4,7 +4,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <Nullable>enable</Nullable>
     <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
-    <SptRuntimePath Condition="'$(SptRuntimePath)' == ''">F:\SPT-4.1.6-Mod-Dev - Copy\SPT_Runtime</SptRuntimePath>
+    <SptRuntimePath Condition="'$(SptRuntimePath)' == ''">$(SPT_RUNTIME_PATH)</SptRuntimePath>
   </PropertyGroup>
   <ItemGroup>
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
@@ -15,6 +15,6 @@
     <Reference Include="0Harmony"><HintPath>$(SptRuntimePath)\0Harmony.dll</HintPath><Private>false</Private></Reference>
   </ItemGroup>
   <Target Name="CheckSptReferences" BeforeTargets="ResolveReferences">
-    <Error Condition="!Exists('$(SptRuntimePath)\SPTarkov.Server.Core.dll')" Text="Set SptRuntimePath to an SPT 4.1.6 SPT_Runtime directory." />
+    <Error Condition="!Exists('$(SptRuntimePath)\SPTarkov.Server.Core.dll')" Text="Set SptRuntimePath (or the SPT_RUNTIME_PATH environment variable) to an SPT 4.1.6 SPT_Runtime directory." />
   </Target>
 </Project>

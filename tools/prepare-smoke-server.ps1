@@ -1,5 +1,6 @@
 param(
-    [string]$SptRuntimePath = 'F:\SPT-4.1.6-Mod-Dev - Copy\SPT_Runtime',
+    # SPT 4.1.6 SPT_Runtime directory; defaults to the SPT_RUNTIME_PATH environment variable.
+    [string]$SptRuntimePath = $env:SPT_RUNTIME_PATH,
     # Fresh directory for this isolated server; must not exist yet.
     [string]$Destination = '',
     [int]$Port = 6987,
@@ -8,6 +9,7 @@ param(
     [switch]$SkipFika
 )
 $ErrorActionPreference = 'Stop'
+if (!$SptRuntimePath) { throw 'Pass -SptRuntimePath or set SPT_RUNTIME_PATH to an SPT 4.1.6 SPT_Runtime directory.' }
 $root = Split-Path $PSScriptRoot -Parent
 if (!$Destination) { $Destination = Join-Path $root 'artifacts\smoke-server' }
 if (Test-Path -LiteralPath $Destination) { throw 'Smoke server already exists; use a fresh directory for a new isolated run.' }

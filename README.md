@@ -80,8 +80,11 @@ and restock counters. It is a read-only diagnostic route.
 Requires .NET SDK 10 and the SPT 4.1.6 runtime assemblies. No NuGet packages are downloaded.
 
 ```powershell
-.\build.ps1 -SptRuntimePath 'F:\Your SPT\SPT_Runtime' -DotnetPath 'C:\path\to\dotnet.exe'
+.\build.ps1 -SptRuntimePath 'F:\Your SPT\SPT_Runtime'
 ```
+
+`-SptRuntimePath` defaults to the `SPT_RUNTIME_PATH` environment variable. `dotnet` is taken from
+`PATH` unless you pass `-DotnetPath` or set `SPT_DOTNET_PATH`.
 
 The build runs source-range, stock integrity, Fika profile-selection and Harmony transaction tests,
 then creates `artifacts/Realism-Trader-Shortages-<version>.zip`, named from the project version. The build never installs into your game.
