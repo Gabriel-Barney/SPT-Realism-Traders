@@ -1,0 +1,9 @@
+* text=auto
+*.cs   text diff=csharp
+*.ps1  text eol=crlf
+*.csproj text
+*.props text
+*.json text
+*.md   text
+*.dll  binary
+*.zip  binary

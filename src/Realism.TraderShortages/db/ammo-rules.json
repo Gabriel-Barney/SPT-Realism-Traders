@@ -1,0 +1,236 @@
+{
+  "Caliber9x18PM": {
+    "Minimum": 40.0,
+    "Maximum": 110.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 15.0,
+    "PenThreshold": 20.0,
+    "DamageThreshold": 0
+  },
+  "Caliber9x19PARA": {
+    "Minimum": 30.0,
+    "Maximum": 95.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 30.0,
+    "PenThreshold": 50.0,
+    "DamageThreshold": 58.0
+  },
+  "Caliber9x21": {
+    "Minimum": 25.0,
+    "Maximum": 85.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 40.0,
+    "PenThreshold": 50.0,
+    "DamageThreshold": 0
+  },
+  "Caliber9x39": {
+    "Minimum": 30.0,
+    "Maximum": 90.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 45.0,
+    "PenThreshold": 55.0,
+    "DamageThreshold": 0
+  },
+  "Caliber1143x23ACP": {
+    "Minimum": 30.0,
+    "Maximum": 95.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 30.0,
+    "PenThreshold": 49.0,
+    "DamageThreshold": 55.0
+  },
+  "Caliber9x33R": {
+    "Minimum": 10.0,
+    "Maximum": 30.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 30.0,
+    "PenThreshold": 0.0,
+    "DamageThreshold": 100.0
+  },
+  "Caliber127x33": {
+    "Minimum": 8.0,
+    "Maximum": 28.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 30.0,
+    "PenThreshold": 0.0,
+    "DamageThreshold": 120.0
+  },
+  "Caliber46x30": {
+    "Minimum": 20.0,
+    "Maximum": 110.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 35.0,
+    "PenThreshold": 50.0,
+    "DamageThreshold": 0
+  },
+  "Caliber57x28": {
+    "Minimum": 20.0,
+    "Maximum": 110.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 35.0,
+    "PenThreshold": 50.0,
+    "DamageThreshold": 0
+  },
+  "Caliber762x25TT": {
+    "Minimum": 40.0,
+    "Maximum": 100.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 20.0,
+    "PenThreshold": 50.0,
+    "DamageThreshold": 0
+  },
+  "Caliber366TKM": {
+    "Minimum": 40.0,
+    "Maximum": 110.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 30.0,
+    "PenThreshold": 55.0,
+    "DamageThreshold": 110.0
+  },
+  "Caliber762x39": {
+    "Minimum": 30.0,
+    "Maximum": 85.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 45.0,
+    "PenThreshold": 55.0,
+    "DamageThreshold": 95.0
+  },
+  "Caliber68x51": {
+    "Minimum": 15.0,
+    "Maximum": 60.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber762x51": {
+    "Minimum": 20.0,
+    "Maximum": 65.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 60.0,
+    "PenThreshold": 60.0,
+    "DamageThreshold": 120.0
+  },
+  "Caliber762x54R": {
+    "Minimum": 25.0,
+    "Maximum": 70.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 55.0,
+    "PenThreshold": 65.0,
+    "DamageThreshold": 120.0
+  },
+  "Caliber762x35": {
+    "Minimum": 20.0,
+    "Maximum": 100.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 45.0,
+    "PenThreshold": 53.0,
+    "DamageThreshold": 100.0
+  },
+  "Caliber556x45NATO": {
+    "Minimum": 20.0,
+    "Maximum": 90.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 60.0,
+    "DamageThreshold": 100.0
+  },
+  "Caliber545x39": {
+    "Minimum": 40.0,
+    "Maximum": 100.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 60.0,
+    "DamageThreshold": 100.0
+  },
+  "Caliber127x55": {
+    "Minimum": 10.0,
+    "Maximum": 90.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 40.0,
+    "PenThreshold": 51.0,
+    "DamageThreshold": 0
+  },
+  "Caliber12g": {
+    "Minimum": 10.0,
+    "Maximum": 20.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 20.0,
+    "PenThreshold": 35.0,
+    "DamageThreshold": 150.0
+  },
+  "Caliber20g": {
+    "Minimum": 20.0,
+    "Maximum": 40.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 10.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber23x75": {
+    "Minimum": 3.0,
+    "Maximum": 15.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber26x75": {
+    "Minimum": 1.0,
+    "Maximum": 2.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber40x46": {
+    "Minimum": 1.0,
+    "Maximum": 3.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 55.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber40mmRU": {
+    "Minimum": 1.0,
+    "Maximum": 3.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 55.0,
+    "PenThreshold": 0,
+    "DamageThreshold": 0
+  },
+  "Caliber86x70": {
+    "Minimum": 5.0,
+    "Maximum": 30.0,
+    "Ammo": true,
+    "CanShortage": true,
+    "Chance": 50.0,
+    "PenThreshold": 70.0,
+    "DamageThreshold": 120.0
+  }
+}

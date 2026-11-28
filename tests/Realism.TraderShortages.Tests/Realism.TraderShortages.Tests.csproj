@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType></PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="../../src/Realism.TraderShortages/Realism.TraderShortages.csproj" />
+    <Reference Include="Mono.Cecil"><HintPath>$(SptRuntimePath)\Mono.Cecil.dll</HintPath><Private>true</Private></Reference>
+    <Content Include="$(SptRuntimePath)\*.dll" CopyToOutputDirectory="PreserveNewest" Link="%(Filename)%(Extension)" />
+    <Content Include="Fixtures\*.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>
